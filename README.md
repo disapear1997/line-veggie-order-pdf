@@ -7,6 +7,8 @@
 
 ![介面示意 / UI mockup](picture/demo.png)
 
+📄 設計稿 / Design doc: [Desgin.pptx](Desgin.pptx)(流程與介面配置 / workflow & UI layout)
+
 ---
 
 ## 中文
